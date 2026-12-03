@@ -2,9 +2,6 @@
 
 An interactive Power BI dashboard that analyzes 7,043 telecom customers to understand **who is leaving, why they leave, and which segments generate the most revenue**.
 
-## Dashboard Preview
-![Dashboard](images/dashboard.png)
-
 ## Objectives
 - Measure the overall churn rate and customer status (Stayed / Churned / Joined)
 - Identify the main reasons and categories behind customer churn
