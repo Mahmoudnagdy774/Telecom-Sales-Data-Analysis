@@ -47,4 +47,4 @@ An interactive Power BI dashboard that analyzes 7,043 telecom customers to under
 ## Author
 **Mahmoud Mohamed Abdeltwab**
 Data Analyst & Flutter Developer
-[LinkedIn](www.linkedin.com/in/mahmoud-mohamed-abdeltawab-qutb-4826ab28b)
+[LinkedIn](mahmoud-mohamed-abdeltawab-qutb-4826ab28b)
